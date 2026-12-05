@@ -19,3 +19,9 @@ Zelo stands as a tribute and a **continuation of the accessibility torch**—ens
 Setiap inovasi yang berarti selalu lahir dari **kepedulian yang mendalam**. **Zelo** terinspirasi dari pengalaman masa sekolah, di mana saya belajar bahwa teknologi sejati bukan hanya tentang kecanggihan kode, melainkan tentang bagaimana ia dapat **menjembatani keterbatasan** dan memberikan ruang bagi siapa saja untuk berkarya.
 
 Zelo hadir sebagai bentuk dedikasi dan **estafet semangat aksesibilitas**—meneruskan obor inovasi agar teknologi nir-sentuh (*zero-touch*) ini bisa semakin luas dan bermanfaat. Harapan terbesar dari proyek *open-source* ini sederhana: *semoga ide kecil ini dapat berguna, menginspirasi pengembang lain, dan membuktikan bahwa karya yang tulus selalu menemukan jalannya untuk menerangi sesama.*
+
+---
+
+> Zelo bukanlah akhir dari sebuah perjalanan, melainkan sebuah simpul kecil dalam bentangan benang panjang bernama kepedulian. Ia tidak diciptakan untuk berdiri megah di atas panggung pujian, melainkan untuk berjalan senyap, menemani, dan membisikkan harapan bahwa keterbatasan tidak pernah menjadi batas akhir bagi sebuah karya.
+> 
+> Jika kode ini sampai di tanganmu, baik sebagai pengguna yang terbantu, pengembang yang melanjutkan, atau siapa saja yang menemukannya, ketahuilah bahwa obor ini kini berada di dekatmu. Teruskan, kembangkan, dan biarkan ia terus menerangi jalan bagi mereka yang sering terlupakan oleh zaman.
