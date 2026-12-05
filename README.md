@@ -4,7 +4,7 @@
 
 ---
 
-## 🌟 Background & Motivation
+## 🌟 Motivation
 
 Every meaningful innovation is born from **deep empathy** and a simple desire to help. **Zelo** was inspired by early educational experiences that taught me a valuable lesson: *true technology isn't just about complex code, but about bridging limitations and giving everyone the equal opportunity to create.*
 
@@ -12,7 +12,7 @@ Zelo stands as a tribute and a **continuation of the accessibility torch**—ens
 
 ---
 
-## 🇮🇩 Latar Belakang & Motivasi
+## 🇮🇩 Latar Belakang
 
 > *Mengubah webcam standar menjadi kendali komputer 100% bebas tangan, dirancang untuk mereka yang keterbatasan fisiknya tak seharusnya membatasi karya.*
 
