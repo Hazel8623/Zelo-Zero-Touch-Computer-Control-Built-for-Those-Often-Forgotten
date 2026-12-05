@@ -12,6 +12,16 @@ Zelo stands as a tribute and a **continuation of the accessibility torch**—ens
 
 ---
 
+## 🚀 Key Features & Capabilities
+
+* **Hybrid Head & Iris Tracking:** Combines macro head movements with subtle eye-tracking overdrive for smooth, precise cursor navigation and dynamic Z-depth distance compensation.
+* **Smart Dwell Click (`1.0s`):** Full hands-free control supporting Left Click, Double-Click, and Drag-and-Drop directly from a floating control dock.
+* **Voice-Aware Auto-Pause:** Automatically detects natural speech patterns and pauses clicking to ensure dictation or conversation remains uninterrupted.
+* **Non-Focus-Stealing Virtual Keyboard:** Built-in QWERTY on-screen keyboard (`WS_EX_NOACTIVATE`) that types cleanly into any active window without Windows UIPI blocking.
+* **Facial Gesture Controls:** Use natural eyebrow raises (`0.65s`) for Right-Click / Pause toggling, and mouth-opening gestures for smooth hands-free vertical scrolling.
+
+---
+
 ## 🇮🇩 Latar Belakang
 
 > *Mengubah webcam standar menjadi kendali komputer 100% bebas tangan, dirancang untuk mereka yang keterbatasan fisiknya tak seharusnya membatasi karya.*
